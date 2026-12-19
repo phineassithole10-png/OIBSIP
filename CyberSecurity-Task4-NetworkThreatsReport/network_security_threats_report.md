@@ -27,15 +27,15 @@ Availability is immediately affected by a DoS or DDoS attack. Users may find the
 
 The broader implications may encompass the loss of sales, disruption of business operations, incident response expenses, and erosion of customer trust. An attack against a DNS provider or a cloud service can also have a cascading effect: When one service fails, it can block many others. Typically a DDoS attack is not designed to steal data; it is usually a distraction in an attempt to get this data in some other way. MITRE ATT&CK describes NDoS as an attack under the Impact tactic because its main goal is to effect on the availability of the system.
 
-** Mitigation strategies**
+**Mitigation strategies**
 
-**1. Apply upstream DDoS protection, traffic scrubbing or a CDN. ** 
+**1. Apply upstream DDoS protection, traffic scrubbing or a CDN.**
    Large attacks should be filtered prior to reaching the organization's Internet connection. A DDoS protection provider, ISP or CDN can receive traffic at several sites and block known malicious traffic and pass clean traffic to the origin server. When the amount of incoming traffic exceeds the bandwidth of the organization, on-site firewalls may not be sufficient. For attacks that are beyond the target network, MITRE suggests filtering the attack upstream via an ISP, CDN or DDoS mitigation specialist.
 
-**2. Rate limit and intelligent traffic filter.  **
+**2. Rate limit and intelligent traffic filter.**
    Firewalls, Web Application Firewalls, and reverse proxies may restrict the number of requests that can be made from a particular source or client in a given time frame. Administrators can also deny access to a list of suspicious protocols, malformed packets, known attacking addresses, or traffic to an unwanted port. Rate limiting is a tricky thing to get right, or else it may end up making legitimate users not able to use the service either. CISA advocates using traffic filtering combined with access-control rules and rate limitations to mitigate a DDoS attack.
 
-**3. Create redundancies and have an incident-response plan in place.  **
+**3. Create redundancies and have an incident-response plan in place.**
    Organizations can mitigate the impact of an attack through load balancing, having multiple servers, widely dispersed data centers, multiple DNS providers, and failover systems. These controls buffer one server or network connection from being the single point of failure. The organization also should have an incident-response plan that outlines technical staff, Internet service provider and Internet DDoS provider contacts, communication methods, evidence collection and recovery procedures. CISA suggests the plan to be immediately in effect, reach out to the ISP or hosting provider, record the attack, and discuss the attack at a later time. NIST also suggests working with service providers upstream and keeping emergency contact details for DDoS response.
 
 ## 3. Man-in-the-Middle (MITM) Attacks
