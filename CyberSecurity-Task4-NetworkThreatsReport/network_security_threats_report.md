@@ -2,7 +2,8 @@
 **Intern:** Phineas Sithole | **Track:** Security Analyst | **Task:** 4
 
 ## 1. Introduction
-<!-- Why network security threats matter today. 1 paragraph. -->
+
+Networks are essential to modern organizations for virtually every function banking, marketing, customer service, data collection, and processing, to mention just a few. All of healthcare, communication and commerce are conducted on the same infrastructure. Such reliance makes it possible to cause significant damage to the system with one attack on the network layer. It can compromise customer confidence in a matter of minutes and steal sensitive information for use in business offline, all while remaining hidden. Threats such as denial-of-service, man-in-the-middle interception, IP spoofing, And DNS poisoning is still one of the most prevalent and harmful attacks reported by organizations such as CISA and the FBI's IC3. This report is a look at each of these four threats:, how the attack functions, a real world attack, impact of the attack, specific, The strategies an administrator might use to mitigate.
 
 ## 2. DoS / DDoS Attacks
 <!-- How it works | real-world example (cite it) | impact | 3 mitigations -->
