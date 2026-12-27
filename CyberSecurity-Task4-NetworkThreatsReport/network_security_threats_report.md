@@ -193,4 +193,43 @@ Once the threats have been analyzed, the following three points are important to
 In general, prevention, detection, response and recovery are vital areas of network security. Admins should not just try to block an attack on the network edge. They should also safeguard identities, ensure the security of DNS and communication protocols, restrict access internally, watch for unusual activity, and be ready to restore the services. These measures diminish the risk of disruption or significant data compromise from DoS/DDoS, MITM, IP Spoofing, or DNS poisoning attacks.
 
 ## 8. References
-<!-- At least 4 credible sources: NIST, CISA, SANS, MITRE ATT&CK, etc. -->
+
+Cisco Talos. (2019, April 17). *DNS hijacking abuses trust in core Internet service*. https://blog.talosintelligence.com/sea-turtle-dns-hijacking/
+
+Cybersecurity and Infrastructure Security Agency. (2018, March 2). *UDP-based amplification attacks using memcached*. https://www.cisa.gov/news-events/alerts/2018/03/02/udp-based-amplification-attacks-using-memcached
+
+Cybersecurity and Infrastructure Security Agency. (2021, February 1). *Securing enterprise wireless networks*. https://www.cisa.gov/news-events/news/securing-enterprise-wireless-networks
+
+Cybersecurity and Infrastructure Security Agency. (2021, February 4). *Mitigate DNS infrastructure tampering*. https://www.cisa.gov/resources-tools/resources/mitigate-dns-infrastructure-tampering
+
+Cybersecurity and Infrastructure Security Agency, Federal Bureau of Investigation, & Multi-State Information Sharing and Analysis Center. (2024, March 21). *Understanding and responding to distributed denial-of-service attacks*. https://www.cisa.gov/sites/default/files/2024-03/understanding-and-responding-to-distributed-denial-of-service-attacks_508c.pdf
+
+Ferguson, P., & Senie, D. (2000). *Network ingress filtering: Defeating denial of service attacks which employ IP source address spoofing* (RFC 2827). Internet Engineering Task Force. https://www.rfc-editor.org/rfc/rfc2827.html
+
+GitHub Engineering. (2018, March 1). *February 28th DDoS incident report*. https://github.blog/2018-03-01-ddos-attack-for-the-record/
+
+Internet Corporation for Assigned Names and Numbers. (2019, March 5). *DNSSEC—What is it and why is it important?* https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-05-en
+
+Krebs, B. (2010, October 26). *Firesheep and the future of web security*. Krebs on Security. https://krebsonsecurity.com/2010/10/firesheep-and-the-future-of-web-security/
+
+Krebs, B. (2016, October 21). *DDoS on Dyn impacts Twitter, Spotify, Reddit*. Krebs on Security. https://krebsonsecurity.com/2016/10/ddos-on-dyn-impacts-twitter-spotify-reddit/
+
+McKay, K. A., & Cooper, D. A. (2019). *Guidelines for the selection, configuration, and use of Transport Layer Security (TLS) implementations* (NIST Special Publication 800-52 Revision 2). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-52r2
+
+MITRE. (n.d.-a). *Adversary-in-the-Middle: T1557*. MITRE ATT&CK. Retrieved December 27, 2026, from https://attack.mitre.org/techniques/T1557/
+
+MITRE. (n.d.-b). *Adversary-in-the-Middle: Evil Twin: T1557.004*. MITRE ATT&CK. Retrieved December 27, 2026, from https://attack.mitre.org/techniques/T1557/004/
+
+MITRE. (n.d.-c). *Network denial of service: T1498*. MITRE ATT&CK. Retrieved December 27, 2026, from https://attack.mitre.org/techniques/T1498/
+
+Rescorla, E. (2018). *The transport layer security (TLS) protocol version 1.3* (RFC 8446). Internet Engineering Task Force. https://doi.org/10.17487/RFC8446
+
+Rose, S., & others. (2022). *Secure Domain Name System (DNS) deployment guide* (NIST Special Publication 800-81-2). National Institute of Standards and Technology. https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-81-2.pdf
+
+SANS Institute. (n.d.). *Cyber-attack*. SANS Cybersecurity Glossary. Retrieved December 27, 2026, from https://www.sans.org/security-resources/glossary-of-terms/cyber-attack
+
+Sriram, K., Montgomery, D., Dickson, B., & others. (2019). *Resilient interdomain traffic exchange: BGP security and DDoS mitigation* (NIST Special Publication 800-189). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-189
+
+Stallings, W. (2020). *Cryptography and network security: Principles and practice* (8th ed.). Pearson.
+
+WIRED. (2016, October 25). *Chinese IoT firm recalls 4.3 million connected cameras after giant botnet attack*. https://www.wired.com/story/internet-down-dyn-october-2016/
