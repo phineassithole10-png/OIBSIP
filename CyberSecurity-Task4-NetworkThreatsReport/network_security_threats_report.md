@@ -76,7 +76,43 @@ The implications for organisations can be data breaches, financial losses, priva
    Multi-factor authentication can minimize the impact of a stolen password, but it won't stop all types of session hijacking. Applications should use secure, short-lived session tokens, and configure cookie attributes, including `Secure`, `HttpOnly`, and `SameSite`. The application should invalidate existing sessions after a user logs out or changes a password. It is also important for organisations to keep an eye out for abnormal log-in locations, device changes and events that are not possible. These controls increase the challenges of an attacker to continue using stolen credentials or session cookies.
 
 ## 4. IP Spoofing
-<!-- How it works | real-world example | impact | 3 mitigations -->
+
+### How it works
+IP spoofing is when a hacker alters the IP address of a packet sent over the network, making it look like it came from somewhere else. The source address is usually employed to determine the origin of a packet, but it is not a guarantee that the packet was sent from that source address. An attacker could spoof this field and conceal the true origin of traffic, spoof a trusted system, or cause responses from another server to be sent to the victim.
+
+IP spoofing is particularly effective in attacks involving connectionless protocols (such as UDP) because they do not require a connection like TCP does. The attacker can then send a message with the victim's IP address in the fake source address. If the request is sent to a service that returns a bigger response, the response is sent to the victim rather than the attacker. This is known as "reflection" and "amplification. Source-address validation is a mechanism to prevent spoofed packets and minimize the potential for reflection based DoS and DDoS attacks (Sriram et al., 2019).
+
+One other type of IP spoofing uses traffic as if it was originating from a friendly internal IP address. It is much harder to use for a typical bidirectional TCP connection, because the attacker has to receive the response packets and perform the TCP handshake. Spoofing is therefore frequently used in one-way floods, UDP-based attacks, reflection attacks and breaking basic IP-address filtering. The Internet Engineering Task Force (IETF) recommends filtering at the network boundary to prevent packets from exiting a network with an un-authorised source address (Ferguson & Senie, 2000).
+
+### Real-world example: The 2018 GitHub Memcached DDoS Attack
+
+The 2018 GitHub memcached DDoS attack is a good example of this.A good example of this is the GitHub memcached DDoS attack from 2018.
+One significant example happened on 28 February 2018, when a recent large DDoS attack took place that leveraged publicly accessible memcached servers. Memcached was a system for caching to enhance application performance; certain servers could be accessed by the public Internet and had enabled the UDP option. They received small requests from these attackers with spoofed GitHub's IP address.
+
+The memcached servers responded to the fake requests by sending much larger replies to GitHub. This enabled the attackers to increase the amount of traffic without increasing the amount of traffic they are sending themselves. According to GitHub, the attack had an estimated rate of 1.35 terabits per second and their mitigation provider was able to bring the attack under control within a short amount of time (GitHub Engineering, 2018). The incident showed how powerful a combination of IP spoofing and an open Internet service could be in making an amplification attack.
+
+The event also revealed that the issue was not just something that affects GitHub's own systems. The exposed memcached servers were the unfortunate victims of the attack. They were rerouted to GitHub since the attacker had spoofed the source IP address. After the incident, the administrators were advised to make sure that all the memcached installations are secured, all the unnecessary UDP access is denied, and no publically accessible services are being used for reflection attack (CISA, 2018).
+
+### Impact of IP spoofing
+
+IP spoofing can help to make it harder to determine where malicious traffic is coming from. The forged address might be logged rather than the attacker's address and the simple firewall rules using only the source IP address can become unreliable. Spoofed traffic can also cause innocent organisations to be blamed for an attack by using the organisations address in the packets.
+The most critical effect is when spoofing is combined with reflection and amplification. They can receive significantly more traffic than the attacker sent, and use up bandwidth and overload the routers, firewalls, servers, or applications. This can result in poor performance, service disruptions, revenue loss, extra incident response costs and more. Another use of IP spoofing is to aid attacks on other systems that rely on network addresses for authentication, such as network protocols, DNS services, etc., without stronger authentication.
+
+### Mitigation strategies
+
+**1. Implement ingress/egress filtering.** 
+
+Source address validation should be used at the edge of an operator's network. Egress filtering restricts devices from sending packets having source addresses that are not part of an organisation. Ingress filtering verifies traffic that is entering into a network and filters out packets with incorrect or impossible source addresses. These controls are outlined in IETF Best Current Practice 38 and they are recommended to minimize the use of spoofed addresses in denial of service attacks (Ferguson & Senie, 2000).
+Implement access control lists and Unicast Reverse Path Forwarding.
+
+**2. Implement access control lists and Unicast Reverse Path Forwarding (uRPF).**
+
+Access-control lists (ACLs) can be used to deny access to private, reserved, or invalid source addresses on external interfaces on the router and firewall. They can also implement Unicast Reverse Path Forwarding (uRPF) to verify that the path back to the reported source address is correct. If the path is not what the device expects, the device may drop the packet. ACLs and uRPF are both source-address-validation methods and can be implemented on the network edge devices (Sriram et al., 2019).
+Eliminate or limit services reflecting.
+
+**3. Eliminate or limit services reflecting.** 
+
+Administrators must not open any unnecessary UDP services (e.g., open memcached, DNS resolvers, or NTP services) to the public Internet. Firewall rules and network segmentation should be used to limit access to services to authorised clients only. Any of the unnecessary UDP features should be turned off, and response-rate limiting should be applied as necessary. CISA recommends that UDP-based services be secured, and filtering and rate controls be implemented to mitigate the risk of amplification attacks (CISA, 2018).
 
 ## 5. DNS Poisoning / Spoofing (bonus)
 <!-- How it works | real-world example | impact | 3 mitigations -->
