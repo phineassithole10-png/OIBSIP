@@ -157,7 +157,7 @@ Organisations should utilise trusted recursive DNS server resolvers, install up 
 ## 6. Comparison Table
 | Threat | Attack Vector | Who Is at Risk | Difficulty to Execute | Ease of Mitigation |
 |---|---|---|---|---|
-| DoS/DDoS |  |  |  |  |
+| DoS/DDoS |Pumps a server, network, a DNS provider, or application with too many requests. A DDoS attack normally uses many compromised devices or a botnet (Cybersecurity and Infrastructure Security Agency et al., 2024; MITRE, n.d.-a). | Websites, online businesses, cloud services, DNS providers, public services, and any organisation that depends on Internet availability. | **Medium.** Basic attacks can be launched using existing tools or rented services, but large and sustained attacks require significant resources or access to a botnet. | **Medium.** Small attacks may be handled with firewall rules and rate limiting. CDN, upstream filtering or a specialist DDoS mitigation provider are typically necessary for large attacks.|
 | MITM |  |  |  |  |
 | IP Spoofing |  |  |  |  |
 | DNS Poisoning |  |  |  |  |
