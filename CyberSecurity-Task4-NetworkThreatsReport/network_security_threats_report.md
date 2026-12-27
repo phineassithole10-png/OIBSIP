@@ -3,7 +3,7 @@
 
 ## 1. Introduction
 
-Networks are essential to modern organizations for virtually every function banking, marketing, customer service, data collection, and processing, to mention just a few. All of healthcare, communication and commerce are conducted on the same infrastructure. Such reliance makes it possible to cause significant damage to the system with one attack on the network layer. It can compromise customer confidence in a matter of minutes and steal sensitive information for use in business offline, all while remaining hidden. Threats such as denial-of-service, man-in-the-middle interception, IP spoofing, And DNS poisoning is still one of the most prevalent and harmful attacks reported by organizations such as CISA and the FBI's IC3. This report is a look at each of these four threats:, how the attack functions, a real world attack, impact of the attack, specific, The strategies an administrator might use to mitigate.
+Networks are vital to modern organizations for nearly all their operations, from banking and marketing to customer service and data processing. Today, this digital backbone powers nearly all healthcare, communication, and commerce. Because of this heavy reliance, an attack on the network layer can have a serious impact. It can take down a company, steal crucial data, and undermine consumer confidence in just a few minutes. Denial of Service (DoS), Man-in-the-Middle (MITM) interception, IP spoofing, and DNS poisoning are some of the most common and devastating attacks reported by organizations such as CISA and the FBI's IC3. This document discusses each of these four threats, explaining how the attacks work, real-life examples, their effects, and what a network administrator can do to mitigate them.
 
 ## 2. DoS / DDoS Attacks
 
@@ -86,7 +86,7 @@ One other type of IP spoofing uses traffic as if it was originating from a frien
 
 ### Real-world example: The 2018 GitHub Memcached DDoS Attack
 
-The 2018 GitHub memcached DDoS attack is a good example of this.A good example of this is the GitHub memcached DDoS attack from 2018.
+A good example of this is the GitHub memcached DDoS attack from 2018.
 One significant example happened on 28 February 2018, when a recent large DDoS attack took place that leveraged publicly accessible memcached servers. Memcached was a system for caching to enhance application performance; certain servers could be accessed by the public Internet and had enabled the UDP option. They received small requests from these attackers with spoofed GitHub's IP address.
 
 The memcached servers responded to the fake requests by sending much larger replies to GitHub. This enabled the attackers to increase the amount of traffic without increasing the amount of traffic they are sending themselves. According to GitHub, the attack had an estimated rate of 1.35 terabits per second and their mitigation provider was able to bring the attack under control within a short amount of time (GitHub Engineering, 2018). The incident showed how powerful a combination of IP spoofing and an open Internet service could be in making an amplification attack.
@@ -131,7 +131,7 @@ The Sea Turtle campaign was one that was reported by Cisco Talos in 2019, where 
 The attackers exploited this position to steal authentication data and attack more accounts. If users continued to enter the right domain names, it could be difficult to detect the redirection. In some instances, the spoofed destination tried to mimic the real service. The campaign proved that DNS attacks do not necessarily require a random guess for the cache value. If an attacker accesses a registrar, DNS provider or authoritative DNS server, they can modify the records directly, impacting all users who depend on them.
 
 The Sea Turtle campaign was unique, in that it was a compromise of the DNS administration and related network infrastructure. Both attacks can deflect users, but the point of compromise is different. Cache poisoning attacks the information in the resolver's cache and DNS hijacking modifies the DNS infrastructure or account settings belonging to the domain owner.
-DNS poisoning and spoofing have an impact.DNS poisoning and spoofing have an impact.
+DNS poisoning and spoofing have an impact.
 
 ### Impact of DNS poisoning and spoofing
 
