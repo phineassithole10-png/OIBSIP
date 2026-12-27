@@ -39,7 +39,41 @@ The broader implications may encompass the loss of sales, disruption of business
    Organizations can mitigate the impact of an attack through load balancing, having multiple servers, widely dispersed data centers, multiple DNS providers, and failover systems. These controls buffer one server or network connection from being the single point of failure. The organization also should have an incident-response plan that outlines technical staff, Internet service provider and Internet DDoS provider contacts, communication methods, evidence collection and recovery procedures. CISA suggests the plan to be immediately in effect, reach out to the ISP or hosting provider, record the attack, and discuss the attack at a later time. NIST also suggests working with service providers upstream and keeping emergency contact details for DDoS response.
 
 ## 3. Man-in-the-Middle (MITM) Attacks
-<!-- How it works | real-world example | impact | 3 mitigations -->
+
+**Conceptually, how MITM attacks are implemented**
+
+A Man-in-the-Middle (MITM) attack is a type of attack in which an attacker secretly introduces himself or herself between two parties that think they are exchanging information directly with each other. The attacker can listen in on the communication, intercept data, alter messages or relay the communications so the victim will not know the interference has occurred. MITRE ATT&CK calls this technique Adversary-in-the-Middle (AiTM). It describes what attackers can do when they position themselves between networked devices to facilitate network sniffing, credential theft, session hijacking, and manipulation of data being sent (MITRE, n.d.-a).
+
+There are several ways of achieving this posture. A technique is called ARP cache poisoning, which is performed by an attacker by transmitting bogus ARP messages to bind the attacker's hardware address to the IP address of a legitimate gateway. Then the victim's device routes network traffic through the attacker's device. Another way is DNS manipulation; this occurs when a user enters the correct URL for a site, but is redirected to a malicious server by the DNS. MITRE also detects Evil Twin attacks, which are rogue wireless access points that are named after a real network (MITRE, n.d.-b).
+
+For example, MITM attacks can take place on an unsecured or weakly secured public Wi-Fi network. When an internet site is not using a secure connection (HTTPS), an attacker on the same network can intercept session cookies or other data transferred between the user and the site. While not all MITM threats are mitigated, encryption, when used properly, makes it much more difficult for an attacker to listen to or tamper with communications. NIST refers to TLS as a method to protect data when it is sent electronically and to give guidance for protocol versions, cryptographic algorithms, certificates, and TLS configuration (McKay & Cooper, 2019).
+
+**Real world scenario: Firesheep and session Hijacking**
+
+Firesheep is a popular example of a real world example that was released in October 2010. Firesheep was a Firefox browser extension used to illustrate the ease of hijacking a webpage session on an insecure public WiFi network. The websites could send session cookies without encryption when users logged in to websites that didn't use HTTPS to secure their entire session. Anyone with Firesheep on the network could steal the cookies and impersonate the victim without knowing their password (Krebs, 2010).
+
+Firesheep was important because it made it possible for people with less technical knowledge to perform session hijacking. If the tool was not available, an attacker had to be more expert in order to be able to steal and reuse a web session cookie. Firesheep publicized the process via a simple web browser interface, and thus raised awareness about the dangers of visiting unencrypted websites on public networks. The incident prompted a broader debate about the necessity of implementing HTTPS for all of a user's interactions on a site rather than just the login page (Krebs, 2010).
+
+Firesheep should not be described as a breach of one particular company. It was a public tool which revealed a vulnerability in websites and networks that didn't have session cookies protected. From a practical standpoint, it was proving that someone could hijack a web session, using a different wireless network, that someone had already authenticated.
+
+**Impact of MITM attacks**
+
+A MITM attack may lead to loss of confidentiality, integrity or authentication. Confidentiality is compromised when passwords are read, session cookies, emails, financial information or other confidential data are read. Integrity is affected when the attacker changes information while it is being transmitted. An attacker can change the message or redirect a user to a fake website, for instance, or alter the information before it reaches the recipient.
+
+Authentication can also be compromised in that the victim could assume that it is talking to a true server if it is really talking to an attacker's server. With a successful MITM attack, it is possible to achieve account takeover, credential theft, financial fraud, delivery of malware, or unauthorised access to business systems. According to MITRE, AiTM attacks can be employed to steal credentials, session cookies, or to alter communications for future malicious purposes (MITRE, n.d.-a).
+
+The implications for organisations can be data breaches, financial losses, privacy violations, regulatory penalties, and loss of customer trust. When the message stolen includes administrative credentials, payment data, health information or confidential business data, it can be particularly devastating.
+
+**Mitigation strategies**
+
+**1. Implement HTTPS and modern TLS securely.**  
+   Sensitive communications should be secured by using HTTPS and current implementation of TLS on websites and applications. Servers should disable obsolete protocols and weak cryptographic algorithms, utilize valid certificates and redirect requests to HTTPS whenever applicable. One of the benefits of HTTP Strict Transport Security (HSTS) is that it can be used to tell the browser that it should only use the HTTPS protocol, and not let an attacker downgrade the protocol to unencrypted HTTP. NIST suggests that secure TLS configuration be used, as well as secure certificate management practices, and modern cryptographic protections (McKay & Cooper, 2019). The TLS 1.3 standard, developed by the IETF, also specifies a protocol that was created to deliver confidentiality and integrity for communications over the Internet (Rescorla, 2018).
+
+**2. Protect wireless and network infrastructure.**  
+   Organisations should have well-configured and encrypted WIFI networks, and they should keep guest networks away from internal systems. Network segmentation, secure switch configurations, monitoring for unusual ARP or DNS activity, and intrusion-prevention tools can help network administrators minimize ARP spoofing and other local interception attacks. When a wireless network's name appears, users should check it before logging on, and should refrain from entering sensitive information when they see the certificate warnings in a browser. CISA advises implementing enterprise wireless network security to limit the potential for unauthorised access and interception, and the use of protective controls (CISA, 2021).
+
+**3. Strong authentication and protecting a sessions.**  
+   Multi-factor authentication can minimize the impact of a stolen password, but it won't stop all types of session hijacking. Applications should use secure, short-lived session tokens, and configure cookie attributes, including `Secure`, `HttpOnly`, and `SameSite`. The application should invalidate existing sessions after a user logs out or changes a password. It is also important for organisations to keep an eye out for abnormal log-in locations, device changes and events that are not possible. These controls increase the challenges of an attacker to continue using stolen credentials or session cookies.
 
 ## 4. IP Spoofing
 <!-- How it works | real-world example | impact | 3 mitigations -->
