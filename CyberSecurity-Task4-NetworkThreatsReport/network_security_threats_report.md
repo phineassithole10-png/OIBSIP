@@ -115,7 +115,44 @@ Eliminate or limit services reflecting.
 Administrators must not open any unnecessary UDP services (e.g., open memcached, DNS resolvers, or NTP services) to the public Internet. Firewall rules and network segmentation should be used to limit access to services to authorised clients only. Any of the unnecessary UDP features should be turned off, and response-rate limiting should be applied as necessary. CISA recommends that UDP-based services be secured, and filtering and rate controls be implemented to mitigate the risk of amplification attacks (CISA, 2018).
 
 ## 5. DNS Poisoning / Spoofing (bonus)
-<!-- How it works | real-world example | impact | 3 mitigations -->
+
+### An explanation of how DNS poisoning and spoofing work.
+
+The Domain Name System (DNS) converts the human-readable domain name, such as example.com, to the IP address necessary to find services on the Internet. The DNS spoofing attack is when the attacker makes a false DNS reply and causes the user to connect to the wrong IP address. A similar attack is called DNS cache poisoning, where bad DNS information is inserted into a DNS resolver's cache. Many users might then be sent the wrong address by the resolver, until the false record expires or is deleted.
+
+An attacker can spoof a legitimate DNS server and return a fake response in advance of the legitimate response. When the resolver accepts the forged response it can store the attacker's record in its cache. If a user asks to be redirected to the impacted domain, he or she can then be sent to an evil website. The attacker could steal payment details, deliver malware, steal passwords or show bogus content from the fake website.
+
+Another possible method of DNS manipulation is to compromise a domain registrar's account or a DNS hosting account or the authoritative DNS server. In this case, attacker alters the legitimate DNS records rather than poisons a resolver's cache. For example, attackers can use the ability to modify DNS settings to send users to websites other than the one they intended to visit, to deliver malware, or to steal credentials and session cookies (MITRE, n.d.).
+
+### Real-world example: The Sea Turtle Campaign (2019)
+
+The Sea Turtle campaign was one that was reported by Cisco Talos in 2019, where the DNS was manipulated. The campaign focused on organisations linked to telecommunications, Internet infrastructure and national security in several countries. The attackers breached accounts or systems that might control DNS information, according to Cisco Talos. They then went on to update DNS settings or route DNS requests to their own infrastructure (Cisco Talos, 2019).
+
+The attackers exploited this position to steal authentication data and attack more accounts. If users continued to enter the right domain names, it could be difficult to detect the redirection. In some instances, the spoofed destination tried to mimic the real service. The campaign proved that DNS attacks do not necessarily require a random guess for the cache value. If an attacker accesses a registrar, DNS provider or authoritative DNS server, they can modify the records directly, impacting all users who depend on them.
+
+The Sea Turtle campaign was unique, in that it was a compromise of the DNS administration and related network infrastructure. Both attacks can deflect users, but the point of compromise is different. Cache poisoning attacks the information in the resolver's cache and DNS hijacking modifies the DNS infrastructure or account settings belonging to the domain owner.
+DNS poisoning and spoofing have an impact.DNS poisoning and spoofing have an impact.
+
+### Impact of DNS poisoning and spoofing
+
+The main impact of DNS poisoning or spoofing is that users are sent to the wrong destination. When a user thinks they are on a legit website, such as a banking or email, or a company site, they are actually on an attacker's site. This can result in a threat to credential theft, phishing, malware installation, financial fraud, and access of unauthorised to other systems.
+DNS manipulation can have other impacts as well as web browsing. Bad DNS entries can cause email traffic to be forwarded to different destinations, affect security updates, hinder web services and make it difficult for an organisation to access its own systems. If an attacker modifies the DNS record for a large service, the impact could last until the bad DNS is purged from caches or until the good DNS is reinstated.
+
+It can be more difficult to identify DNS spoofing if the fake site is visually identical to the original site. Some attacks can be detected with HTTPS as a user may be warned by a browser if there's an invalid certificate. Users should not disregard certificate warnings, though, and DNS records do not need to be protected from changing in the case of HTTPS. As a result, DNS security and secure web encryption must go hand in hand.
+
+### Mitigation strategies
+
+**1. Deploy DNS Security Extensions (DNSSEC).** 
+
+DNSSEC is a protocol that uses digital signatures to give data-origin authentication and integrity assurance for DNS records. A validating resolver can verify if a DNS response comes from the zone being validated by the owner of the zone and if a record has been modified. DNSSEC doesn't encrypt the DNS request, but does help prevent DNS resolvers from accepting forged DNS data. According to ICANN, DNSSEC aims to “facilitate the verification of signed records by DNS resolvers to prevent DNS cache poisoning and redirection” (Internet Corporation for Assigned Names and Numbers, 2019). Organisations should be signing their domains correctly, and validating DNSSEC responses from their DNS resolvers.
+
+**2. Secure the administration accounts and infrastructure of DNS.**
+
+Multi factor authentication for registrar, DNS provider and cloud administration accounts should be used by organisations. Only authorised staff should make DNS changes and approval procedures should be used to review changes. Unique passwords are to be used for administrative accounts; and access should be recorded and monitored for any changes that are unexpected. CISA advises to update credentials for accounts that can edit DNS records, review DNS settings, and keep a list of domain names and DNS providers (Cybersecurity and Infrastructure Security Agency, 2021).
+
+**3. Employ secure resolvers, monitoring and checks on certificates.**
+
+Organisations should utilise trusted recursive DNS server resolvers, install up to date DNS server software and block recursive queries by unauthorised external systems. It is the duty of the administrator to check the dns records for unusual activity, check the answer of different resolvers and look at unusual values of TTL or newly added name servers. Additionally, a protective DNS service can help to counter known malicious sites and alert users if they try to access suspicious sites. Applicants and users must validate TLS certificates and report certificate warnings rather than by-pass them.
 
 ## 6. Comparison Table
 | Threat | Attack Vector | Who Is at Risk | Difficulty to Execute | Ease of Mitigation |
