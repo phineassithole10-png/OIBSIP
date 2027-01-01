@@ -99,7 +99,7 @@ Security can easily trace the call number if an employee calls in a strange call
 | Phishing | An attack targeting a large base of users or specific executives (Whaling attack). | Urgency, fear, curiosity, or trust in a known brand. | Phishing-resistant MFA, email authentication (SPF/DKIM/DMARC) and regular training. |
 | Pretexting | Helpdesk staff, HR or Finance departments. | Empathy, helpfulness, deference to authority or fear of getting in trouble. | Strict out-of-band identity verification (callback policies) and Zero Trust access. |
 | Baiting | Curious employees or those seeking free software. | Greed, curiosity or the need to get a quick reward. | Disabling AutoRun on endpoints, blocking unauthorized USB ports, and using approved software repositories. |
-| Quid Pro Quo | Employees with minor technical problems. Reciprocity (wanting the other person "to help" you) and thank-you for "help". Strict IT policies - "IT does not ask for passwords" and logging and monitoring helpdesk calls. |
+| Quid Pro Quo | Employees with minor technical problems. | Reciprocity (wanting the other person "to help" you) and gratitude for "help". | Strict IT policies (eg "IT does not ask for passwords") and logging or monitoring helpdesk calls. |
 
 ## 7. Organisational Recommendations
 <!-- A 5-point employee security awareness training checklist. -->
