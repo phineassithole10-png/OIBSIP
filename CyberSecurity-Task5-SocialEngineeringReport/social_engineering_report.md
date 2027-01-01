@@ -79,7 +79,7 @@ Use conference swag, QR codes, and “too good to be true” enticements, to enc
 
 Quid pro quo is a Latin phrase that means "something for something". Within the context of social engineering, it is a strategy in which a potential attacker provides an advantage, service or “fix” for sensitive data, access or credentials. 
 
-While quid pro quo is typically a one-time exchange, pretexting tends to be a long-term fabricated situation. One of the classic examples is when an attacker pretends to be from IT support. The attacker could dial multiple extensions in an organization pretending to be a member of the internal help desk. Eventually, they end up with an employee that has a small technical problem. The attacker then promises to "fix the problem" at that very moment, but asks the employee to temporarily disable the security software or give their username and password to the "technician" so the "technician" can "install the patch.
+While quid pro quo is typically a one-time exchange, pretexting tends to be a long-term fabricated situation. One of the classic examples is when an attacker pretends to be from IT support. The attacker could dial multiple extensions in an organization pretending to be a member of the internal help desk. Eventually, they end up with an employee that has a small technical problem. The attacker then promises to "fix the problem" at that very moment, but asks the employee to temporarily disable the security software or give their username and password to the "technician" so the "technician" can "install the patch".
 
 ### Prevention Measures
 These are some of the strategies organizations can take to defend themselves against quid pro quo attacks:
@@ -96,10 +96,10 @@ Security can easily trace the call number if an employee calls in a strange call
 ## 6. Comparison Table
 | Attack Type | Primary Target | Psychological Lever Exploited | Best Countermeasure |
 |---|---|---|---|
-| Phishing |  |  |  |
-| Pretexting |  |  |  |
-| Baiting |  |  |  |
-| Quid Pro Quo |  |  |  |
+| Phishing | An attack targeting a large base of users or specific executives (Whaling attack). | Urgency, fear, curiosity, or trust in a known brand. | Phishing-resistant MFA, email authentication (SPF/DKIM/DMARC) and regular training. |
+| Pretexting | Helpdesk staff, HR or Finance departments. | Empathy, helpfulness, deference to authority or fear of getting in trouble. | Strict out-of-band identity verification (callback policies) and Zero Trust access. |
+| Baiting | Curious employees or those seeking free software. | Greed, curiosity or the need to get a quick reward. | Disabling AutoRun on endpoints, blocking unauthorized USB ports, and using approved software repositories. |
+| Quid Pro Quo | Employees with minor technical problems. Reciprocity (wanting the other person "to help" you) and thank-you for "help". Strict IT policies - "IT does not ask for passwords" and logging and monitoring helpdesk calls. |
 
 ## 7. Organisational Recommendations
 <!-- A 5-point employee security awareness training checklist. -->
