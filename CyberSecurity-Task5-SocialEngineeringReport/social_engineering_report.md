@@ -19,10 +19,11 @@ A real-world example not suggested by the task card can be seen in the 2016 spea
 
 ### Four Prevention Recommendations
 
-**1. Use phishing-resistant multi-factor authentication (MFA) for all accounts**, including hardware security keys or passkeys, which are more difficult to be stolen and relayed.
-Never do this in-band: 
+**1. Use phishing-resistant multi-factor authentication (MFA) for all accounts:** 
+Including hardware security keys or passkeys, which are more difficult to be stolen and relayed.Never do this in-band: 
 
-**2. Check sender identity and domains out of band: Check full headers,** lookalike domains and confirm unexpected payment, payroll or IT requests using known internal phone number or directory.
+**2. Check sender identity and domains out of band:** 
+Check full headers, lookalike domains and confirm unexpected payment, payroll or IT requests using known internal phone number or directory.
 
 **3. Strengthen email and messaging security:**
 Ensure that users are not reaching credential pages due to unchecked links, apply Sender Policy Framework (SPF), Domain Based Message Authentication Reporting and Conformance (DMARC), and DomainKeys Identified Mail (DKIM) authentication, and default to blocking risky attachment types.
@@ -41,7 +42,7 @@ They do this by combining open-source information (such as organizational charts
 
 One of the recent real-world incidents is the September 2023 attack on MGM Resorts International (Metro-Goldwyn-Mayer) which was attributed in the public record to the Scattered Spider threat group that was associated with the ALPHV/BlackCat ransomware operation. Instead of exploiting a zero day software vulnerability, attackers allegedly dug up the employee's public profile on LinkedIn and called the IT help desk of MGM, which they pretended to be. The callers then provided the collected data to help-desk staff during a short conversation, convincing them to change the account's password and MFA settings, which enabled them to obtain valid access to MGM's cloud environment and Okta identity platform.
 
-Upon infiltration, the attackers rapidly gained privileges, stole personal customer information, and spread ransomware throughout MGM's network.The ransomware encrypted much of the environment, MGM refused to pay the ransom for the intrusion that caused the disruption of its slot machines, digital room keys, reservation platform, and mobile services at its properties for about ten days. In its October 5, 2023 filing of Form 8-K with the U.S. Securities and Exchange Commission (SEC), MGM provided an estimate of $100 million negative impact to Adjusted Property earnings before interest, taxes, depreciation, amortization, and restructuring or rent costs (EBITDAR), along with less than $10 million in one-time expenses related to the response.
+Upon infiltration, the attackers rapidly gained privileges, stole personal customer information, and The ransomware encrypted much of the environment. MGM refused to pay the ransom, but the intrusion still caused the disruption of its slot machines, digital room keys, reservation platform, and mobile services at its properties for about ten days. In its October 5, 2023 filing of Form 8-K with the U.S. Securities and Exchange Commission (SEC), MGM provided an estimate of $100 million negative impact to Adjusted Property earnings before interest, taxes, depreciation, amortization, and restructuring or rent costs (EBITDAR), along with less than $10 million in one-time expenses related to the response.
 
 ### Three Prevention Measures
 
