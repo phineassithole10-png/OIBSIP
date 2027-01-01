@@ -102,7 +102,50 @@ Security can easily trace the call number if an employee calls in a strange call
 | Quid Pro Quo | Employees with minor technical problems. | Reciprocity (wanting the other person "to help" you) and gratitude for "help". | Strict IT policies (eg "IT does not ask for passwords") and logging or monitoring helpdesk calls. |
 
 ## 7. Organisational Recommendations
-<!-- A 5-point employee security awareness training checklist. -->
+
+Organizations need to get beyond an annual compliance video, and establish a continuous, up-to-date, and effective security awareness program, to create a resilient human firewall. The following is a 5-point checklist for the essential elements of an effective employee training strategy:
+
+**1. Educate and Train Staff on Identifying and Reporting of Social Engineering:** (e.g., Phishing, Pretexting, Baiting – Urgent Language, Unexpected Attachments, Credential Requests).
+Have a clear and blame-free procedure for reporting suspicious emails or calls to the security team ASAP.
+
+**2. Apply Good Password Practices and MFA:** 
+Train staff about the importance of using complex and unique passwords, and Multi-Factor Authentication (MFA). Remind them that IT will NEVER ask them for their password or MFA codes via phone, text or email.
+
+**3. Secure physical and digital environments:**
+Train staff on the risks associated with physical baiting such as plugging into found USB drives, and using insecure public Wi-Fi for work. 
+
+**4. Practice safe data handling:**
+Train staff on identifying sensitive data and the approved methods of handling the data both internally and externally. This encompasses checking recipient e-mail addresses prior to sending private info, plus encrypted channels when needed.
+
+**5. Familiarize all employees with Incident Response Procedures:** 
+Make sure everyone understands their actions in the event they think they have clicked on a malicious link or that their credentials have been compromised. The process must be straightforward: disconnect from network, report to IT right away and don't try to repair themselves.
 
 ## 8. References
-<!-- At least 4 credible sources (SANS, CISA, academic papers, etc.). -->
+
+Anti-Phishing Working Group. (2026). *Phishing activity trends report: 2nd quarter 2026*. APWG. 
+
+Center for Security Studies. (2017). *Hotspot analysis: Stuxnet* (CSS Cyber Defense Project). ETH Zurich. https://css.ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/Cyber-Reports-2017-04.pdf
+
+Cybersecurity and Infrastructure Security Agency. (2021, February 1). *Avoiding social engineering and phishing attacks*. https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks
+
+CyberX World. (2026). *Baiting attack: Definition, examples, and prevention*. CyberX. 
+
+Federal Bureau of Investigation. (2018, July 13). *Indictment: United States v. Viktor Borisovich Netyksho et al.* U.S. Department of Justice. https://www.justice.gov
+
+Federal Bureau of Investigation. (2026). *Internet crime report 2025*. FBI Internet Crime Complaint Center (IC3). 
+
+IT GOAT. (2026). *Social engineering attacks: Types, examples, and prevention*. IT GOAT. 
+
+KnowBe4. (2026). *2026 phishing by the numbers benchmark report*. KnowBe4. 
+
+National Institute of Standards and Technology. (n.d.). *Small business cybersecurity case study series*. https://www.nist.gov
+
+SANS Institute. (n.d.). *SANS InfoSec Reading Room: Social engineering*. https://www.sans.org/reading-room/
+
+Securities and Exchange Commission. (2023, October 5). *Form 8-K: MGM Resorts International cybersecurity incident disclosure*. https://www.sec.gov
+
+Shieldworkz. (2026). *Stuxnet: The cyber weapon that changed the world*. Shieldworkz. 
+
+TYREX. (n.d.). *The impact of Stuxnet on industrial control systems*. TYREX Cybersecurity. 
+
+Verizon. (2026). *2026 data breach investigations report*. https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf
