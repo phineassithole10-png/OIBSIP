@@ -59,7 +59,7 @@ Provide employees with explicit permission to stop unusual requests and escalate
 
 Baiting is a type of social engineering technique that tricks the victim by promising something valuable (free tool, bonus, or interesting file), forcing the victim to install malware or reveal information (CyberX World, 2026; IT GOAT, 2026). Physical baiting consists of tangible items such as USB flash drives, conference swag or charging cords left in places where employees are likely to find them, digital baiting involves fake software installers, pirated media, or confusing pop up messages, and hybrid baiting combines both tactics, for example a QR (Quick Response) code on a flyer directing to a malicious website (CyberX World, 2026; IT GOAT, 2026).
 
-Real-World Case Study: Stuxnet and Removable-Media Propagation
+**Real-World Case Study: Stuxnet and Removable-Media Propagation**
 
 The Stuxnet worm from 2010 is a real-life example of a removable media attack, in which the attacker made use of a physical transfer mechanism to communicate between isolated environments where network defenses were unable to reach (Center for Security Studies [CSS], 2017; Shieldworkz, 2026). Instead of exploiting the Internet, attackers exploited Windows vulnerabilities on systems associated with Iran's Natanz enrichment facility using infected USB drives placed via contractor and supply-chain contact points to target Siemens Programmable Logic Controllers (PLCs) that were controlling centrifuge motors (CSS, 2017; Shieldworkz, 2026).
 
