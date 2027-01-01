@@ -75,8 +75,23 @@ If staff need to download software, applications, updates, and drivers are requi
 **3. Conduct practical awareness exercises**
 Use conference swag, QR codes, and “too good to be true” enticements, to encourage automatic reporting of found media (CyberX World, 2026; National Institute of Standards and Technology [NIST], n.d.).
 
-## 5. Quid Pro Quo (Bonus)
-<!-- Explanation and prevention. -->
+## 5. Quid Pro Quo
+
+Quid pro quo is a Latin phrase that means "something for something". Within the context of social engineering, it is a strategy in which a potential attacker provides an advantage, service or “fix” for sensitive data, access or credentials. 
+
+While quid pro quo is typically a one-time exchange, pretexting tends to be a long-term fabricated situation. One of the classic examples is when an attacker pretends to be from IT support. The attacker could dial multiple extensions in an organization pretending to be a member of the internal help desk. Eventually, they end up with an employee that has a small technical problem. The attacker then promises to "fix the problem" at that very moment, but asks the employee to temporarily disable the security software or give their username and password to the "technician" so the "technician" can "install the patch.
+
+### Prevention Measures
+These are some of the strategies organizations can take to defend themselves against quid pro quo attacks:
+
+**1. Verify Inbound IT Requests:**
+Set a policy that no employee should ever be contacted by the IT department without verification of an IT request. When an employee receives a call from someone claiming to be a tech support specialist they should hang up and call the official IT helpdesk phone number to confirm.
+
+**2. Never share credentials:**
+Employees should be instructed not to give their passwords or multi-factor authentication (MFA) codes, even when being requested by someone they know on the telephone, email or chat.
+
+**3. Log and monitor helpdesk communication (in and out):**
+Security can easily trace the call number if an employee calls in a strange call and alert other employees.
 
 ## 6. Comparison Table
 | Attack Type | Primary Target | Psychological Lever Exploited | Best Countermeasure |
