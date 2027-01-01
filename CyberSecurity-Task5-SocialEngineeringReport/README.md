@@ -24,7 +24,7 @@ Additionally, the report includes a comparison table summarizing the psychologic
 
 ## 📖 How to View the Report
 1. Click on the `social_engineering_report.md` file in this repository.
-2. GitHub will automatically render the Markdown into a readable format. 
+2. GitHub will automatically render the Markdown into a readable format 
 3. You can scroll through the sections or use the "Go to file" feature to jump to specific threats.
 
 ## 📝 Process
